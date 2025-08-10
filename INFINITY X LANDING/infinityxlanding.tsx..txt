@@ -1,0 +1,61 @@
+import React from "react";
+
+export default function InfinityXLanding() {
+  const PAYMENT_ONE_TIME = "https://paypal.me/munyandlovu11/299";
+  const PAYMENT_SUB = "https://paypal.me/munyandlovu11/49";
+  const MYFXBOOK_LINK = "https://www.myfxbook.com/your-account";
+  const LOGO_SRC = "/assets/infinityx-logo.png";
+  const INSTAGRAM_LINK = "https://instagram.com/_gl0ck_fx";
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-slate-900 via-slate-950 to-black text-slate-100 antialiased">
+      <header className="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+        <div className="flex items-center gap-4">
+          <img src={LOGO_SRC} alt="Infinity X logo" className="h-10 w-10 object-contain" />
+          <div>
+            <h1 className="text-xl font-semibold tracking-wide">Infinity X</h1>
+            <p className="text-xs text-slate-400">The future of automated trading</p>
+          </div>
+        </div>
+        <nav className="flex items-center gap-4">
+          <a href="#features" className="text-sm hover:text-white">Features</a>
+          <a href="#performance" className="text-sm hover:text-white">Performance</a>
+          <a href="#pricing" className="text-sm hover:text-white">Pricing</a>
+          <a href={INSTAGRAM_LINK} target="_blank" rel="noreferrer" className="text-sm hover:text-white">Instagram</a>
+          <a href={PAYMENT_ONE_TIME} className="ml-4 inline-flex items-center gap-2 rounded-md bg-blue-500 px-4 py-2 text-sm font-medium text-black hover:brightness-95">Buy Now</a>
+        </nav>
+      </header>
+
+      {/* HERO */}
+      <section className="max-w-6xl mx-auto px-6 pt-12 pb-16 flex flex-col lg:flex-row items-center gap-12">
+        <div className="flex-1">
+          <h2 className="text-4xl lg:text-5xl font-extrabold leading-tight">Infinity X — Automated trading made reliable.</h2>
+          <p className="mt-6 text-lg text-slate-300 max-w-xl">Trade 24/7 with a purpose-built Expert Advisor (MT4 & MT5) engineered for stability, risk control, and consistent returns. Backtested on 10+ years of data and live-verified on real accounts.</p>
+
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href={PAYMENT_ONE_TIME} className="inline-flex items-center gap-2 rounded-md bg-blue-500 px-5 py-3 font-semibold text-black shadow">Buy One-Time</a>
+            <a href={PAYMENT_SUB} className="inline-flex items-center gap-2 rounded-md border border-slate-700 px-5 py-3 text-sm">Subscribe Monthly</a>
+            <a href={MYFXBOOK_LINK} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md border border-slate-700 px-5 py-3 text-sm">View Live Stats</a>
+          </div>
+
+          {/* Embedded Video */}
+          <div id="demo" className="mt-8">
+            <iframe
+              width="100%"
+              height="315"
+              src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+              title="Infinity X Demo"
+              frameBorder="0"
+              allowFullScreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="max-w-7xl mx-auto px-6 py-12">
+        <p className="text-sm text-slate-400">⚠ Trading involves risk. Past performance is not indicative of future results. Infinity X is a software product — we provide no guarantees of profit. Always run on a demo before live deployment.</p>
+      </footer>
+    </div>
+  );
+}
